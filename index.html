@@ -1,1 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>BY TOOLS – Beta</title>
+<meta name="claude:search" content="Landing page for BY TOOLS, a set of tools that make everyday Revit work easier. The page clearly states this is the beta version. White, purple and deep burgundy design with a red accent. Similar to a software product or plugin landing page.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&family=Manrope:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#ffffff; --bg2:#f5f0fb; --ink:#2a0a1c; --muted:#6a5a73;
+  --purple:#6d3fb2; --burgundy:#4a0e2b; --red:#c0283a; --line:#e3d9f0; --on-dark:#ffffff;
+  box-sizing:border-box;
+  padding-top:env(safe-area-inset-top,0px); padding-bottom:env(safe-area-inset-bottom,0px);
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){--bg:#16091a;--bg2:#21102a;--ink:#f6eefa;--muted:#b9a6c4;--purple:#a77de6;--line:#3a2347;}
+}
+:root[data-theme="dark"]{--bg:#16091a;--bg2:#21102a;--ink:#f6eefa;--muted:#b9a6c4;--purple:#a77de6;--line:#3a2347;}
+html{scroll-padding-top:env(safe-area-inset-top,0px);color-scheme:light dark}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:'Manrope',system-ui,sans-serif;line-height:1.6}
+h1,h2,h3{font-family:'Bricolage Grotesque','Manrope',system-ui,sans-serif;line-height:1.05;margin:0}
+.wrap{max-width:1040px;margin:0 auto;padding:0 24px}
+header{display:flex;justify-content:space-between;align-items:center;padding:22px 0}
+.logo{font-family:'Bricolage Grotesque',sans-serif;font-weight:800;font-size:22px;letter-spacing:.02em;color:var(--burgundy)}
+.logo b{color:var(--red)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .logo{color:var(--ink)}}
+:root[data-theme="dark"] .logo{color:var(--ink)}
+.pill{display:inline-flex;align-items:center;gap:8px;border:1.5px solid var(--red);color:var(--red);border-radius:999px;padding:5px 14px;font-weight:600;font-size:14px}
+.pill i{width:8px;height:8px;border-radius:50%;background:var(--red)}
+.hero{position:relative;background:linear-gradient(135deg,var(--burgundy) 0%,#3a1450 70%,var(--purple) 140%);color:var(--on-dark);border-radius:28px;padding:72px 48px;overflow:hidden}
+.hero::before{content:"";position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.07) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.07) 1px,transparent 1px);background-size:40px 40px;mask-image:linear-gradient(120deg,transparent 20%,#000 100%);-webkit-mask-image:linear-gradient(120deg,transparent 20%,#000 100%)}
+.hero>*{position:relative}
+.hero h1{font-size:clamp(56px,12vw,128px);font-weight:800;letter-spacing:-.03em}
+.hero h1 span{color:#ff6b7c}
+.hero p{max-width:34ch;font-size:clamp(18px,2.4vw,24px);margin:22px 0 32px;color:#f0e4f7}
+.badge{display:inline-block;background:#fff;color:var(--burgundy);border-radius:10px;padding:10px 18px;font-weight:700}
+.badge em{font-style:normal;color:var(--red)}
+section{padding:72px 0 24px}
+.cols{display:grid;grid-template-columns:1fr 1.4fr;gap:40px;align-items:start}
+section h2{font-size:clamp(30px,4.5vw,46px);color:var(--purple);font-weight:700}
+section p{margin:0 0 14px;color:var(--muted);font-size:18px;max-width:60ch}
+.notice{margin:56px 0 0;background:var(--bg2);border-left:6px solid var(--red);border-radius:12px;padding:26px 28px}
+.notice h3{font-size:24px;color:var(--purple);margin-bottom:8px}
+.notice p{margin:0;color:var(--ink);font-size:17px}
+footer{padding:48px 0 40px;color:var(--muted);font-size:14px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
+@media (max-width:720px){.hero{padding:48px 24px;border-radius:20px}.cols{grid-template-columns:1fr;gap:16px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="logo">BY<b> </b>TOOLS</div>
+    <span class="pill"><i></i>Beta</span>
+  </header>
 
+  <main>
+    <div class="hero">
+      <h1>BY <span>TOOLS</span></h1>
+      <p>Tools that make your Revit work faster and simpler.</p>
+      <span class="badge">You’re viewing the <em>beta version</em></span>
+    </div>
+
+    <section>
+      <div class="cols">
+        <h2>Why BY TOOLS</h2>
+        <div>
+          <p>Revit projects are full of repetitive tasks. BY TOOLS is built to take that weight off, so you can spend your time on the design and the model instead.</p>
+          <p>Our goal is simple: make everyday Revit work easier.</p>
+        </div>
+      </div>
+      <div class="notice">
+        <h3>This is the beta version</h3>
+        <p>BY TOOLS is still being tested and improved. Things may change as we go.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <span>BY TOOLS – Beta version</span>
+    <span>© 2026 BY TOOLS</span>
+  </footer>
+</div>
+</body>
+</html>
